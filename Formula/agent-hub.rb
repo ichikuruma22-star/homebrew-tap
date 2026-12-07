@@ -35,6 +35,6 @@ class AgentHub < Formula
   end
 
   test do
-    assert_match "3.0.3", shell_output("#{bin}/agent-hub --version")
+    assert_match "3.1.1", shell_output("#{bin}/agent-hub --version")
   end
 end
