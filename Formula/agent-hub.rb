@@ -1,8 +1,8 @@
 class AgentHub < Formula
   desc "Local MCP room & harness connecting 35 AI apps and 28 models"
   homepage "https://github.com/ichikuruma22-star/agent-hub"
-  url "https://github.com/ichikuruma22-star/agent-hub/archive/refs/tags/v3.0.3.tar.gz"
-  sha256 "ac61bf2b06d5563850add99564d95a483c1dcf0c98cefa0ebe67d5c8feeceada"
+  url "https://github.com/ichikuruma22-star/agent-hub/archive/refs/tags/v3.1.1.tar.gz"
+  sha256 "066cc99cfef6dc3a1a7b1ba8e7a27287338f68965449e20c8b9540a0b591941a"
   license "MIT"
 
   depends_on "node"
