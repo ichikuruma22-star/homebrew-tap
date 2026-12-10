@@ -1,8 +1,8 @@
 class AgentHub < Formula
-  desc "Local MCP room & harness connecting 36 AI apps and 28 models"
+  desc "Local MCP room & harness connecting 36 AI apps, CDP browser Design Mode, and 28 models"
   homepage "https://github.com/ichikuruma22-star/agent-hub"
-  url "https://github.com/ichikuruma22-star/agent-hub/archive/refs/tags/v3.6.0.tar.gz"
-  sha256 "d0296d05189868ccf09568cd5b60ef83b91a43fba43933e6f26c478490874e95"
+  url "https://github.com/ichikuruma22-star/agent-hub/archive/refs/tags/v3.7.0.tar.gz"
+  sha256 "1c0f387866afecbc71f1a58fa72ba530d90affb94ec1188207d23a1c7b04395d"
   license "MIT"
 
   depends_on "node"
@@ -35,6 +35,6 @@ class AgentHub < Formula
   end
 
   test do
-    assert_match "3.6.0", shell_output("#{bin}/agent-hub --version")
+    assert_match "3.7.0", shell_output("#{bin}/agent-hub --version")
   end
 end
